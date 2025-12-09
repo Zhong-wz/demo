@@ -1,0 +1,15 @@
+# config/config.yaml
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+
+data:
+  main_data_file: "main_data_advanced.csv"
+  od_files:
+    - "od_matrix_2019.csv"
+    - "od_matrix_2020.csv"
+    - "od_matrix_2021.csv"
+    - "od_matrix_2022.csv"
+    - "od_matrix_2023.csv"
+  od_full_file: "od_matrix_full.csv"
+  years: [2019, 2020, 2021, 2022, 2023]
